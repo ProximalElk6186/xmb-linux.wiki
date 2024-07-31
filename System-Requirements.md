@@ -2,7 +2,7 @@ CPU: Linux kernel AND Firefox web browser as well as some of the packages should
 
 ***
 
-RAM: it should exist
+RAM: it should exist (well theoretically you can make an OS that uses only the CPU registers)
 
 ***
 
