@@ -1,4 +1,4 @@
-CPU: Linux kernel AND Firefox web browser as well as some of the packages should be compilable for it
+CPU: Linux kernel should be compilable for it
 
 ***
 
